@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="Sahil Nagar is an aspiring web developer studying Computer Science Engineering in Faridabad, India. Explore his skills and projects.">
+  <title>Sahil Nagar | Aspiring Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sahil Nagar, home">SN<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Aspiring Web Developer <span class="eyebrow-divider">—</span> Faridabad, India</p>
+        <h1>Hi, I’m Sahil.<br>I build things for the <span class="gradient-text">web.</span></h1>
+        <p class="hero-description">A Computer Science Engineering student who enjoys turning ideas into useful, thoughtful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-socials" aria-label="Social profiles">
+          <a href="https://github.com/sahilnagar82" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <span aria-hidden="true" class="social-separator">/</span>
+          <a href="https://www.linkedin.com/in/sahil-nagar-505853377/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="hero-glow"></div>
+        <div class="code-card">
+          <div class="code-card-top"><span></span><span></span><span></span><i>hello.py</i></div>
+          <div class="code-lines">
+            <p><b>01</b> <span class="code-purple">class</span> <span class="code-blue">Developer</span>:</p>
+            <p><b>02</b> &nbsp;&nbsp;<span class="code-purple">def</span> <span class="code-yellow">build</span>(self):</p>
+            <p><b>03</b> &nbsp;&nbsp;&nbsp;&nbsp;ideas = <span class="code-green">"something real"</span></p>
+            <p><b>04</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span> ideas</p>
+            <p><b>05</b></p>
+            <p><b>06</b> me = <span class="code-blue">Developer</span>()</p>
+            <p><b>07</b> me.<span class="code-yellow">build</span>()<span class="cursor">▍</span></p>
+          </div>
+        </div>
+        <div class="floating-chip chip-code"><span>&lt;/&gt;</span> curious by nature</div>
+        <div class="floating-chip chip-location"><span class="status-dot"></span> Building & learning</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / A little about me</p>
+          <h2>Curiosity in.<br><span class="gradient-text">Good code out.</span></h2>
+        </div>
+        <div class="about-copy reveal">
+          <p class="lead">I’m Sahil Nagar, a Computer Science Engineering student with a growing interest in web development and building practical software.</p>
+          <p>From creating a student assessment platform to exploring frontend interfaces, I enjoy learning how the pieces of a product come together. I’m currently in my 7th semester and keep expanding my skills by working on projects and learning by doing.</p>
+          <div class="about-facts">
+            <div><span class="fact-label">Currently</span><span>B.Tech CSE · 7th semester</span></div>
+            <div><span class="fact-label">Based in</span><span>Faridabad, Haryana, India</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">02 / My toolkit</p>
+          <h2>Tools I work <span class="gradient-text">with.</span></h2>
+          <p class="section-intro">A growing toolkit for building across the frontend and backend.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><span class="skill-icon icon-html">5</span><h3>HTML</h3><p>Semantic structure</p></article>
+          <article class="skill-card reveal"><span class="skill-icon icon-css">✳</span><h3>CSS</h3><p>Layouts & styling</p></article>
+          <article class="skill-card reveal"><span class="skill-icon icon-js">JS</span><h3>JavaScript</h3><p>Interactive experiences</p></article>
+          <article class="skill-card reveal"><span class="skill-icon icon-py">Py</span><h3>Python</h3><p>Application logic</p></article>
+          <article class="skill-card reveal"><span class="skill-icon icon-flask">F</span><h3>Flask</h3><p>Web applications</p></article>
+          <article class="skill-card reveal"><span class="skill-icon icon-db">▤</span><h3>MySQL</h3><p>Relational databases</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading projects-heading reveal">
+          <div><p class="eyebrow">03 / Selected work</p><h2>Things I’ve <span class="gradient-text">built.</span></h2></div>
+          <p class="section-intro">A few projects where I’ve put my learning into practice.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured reveal" aria-labelledby="assesspro-title">
+            <div class="project-visual assess-visual" aria-hidden="true">
+              <div class="dashboard-window">
+                <div class="dash-sidebar"><span></span><i></i><i></i><i></i></div>
+                <div class="dash-content"><div class="dash-heading"></div><div class="dash-stats"><i></i><i></i><i></i></div><div class="dash-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+              </div>
+              <span class="visual-label">ASSESSPRO / DASHBOARD</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span>01</span><span>Full-stack · Academic</span></div>
+              <h3 id="assesspro-title">AssessPro</h3>
+              <p>A student assessment management system with dedicated modules for Admin, Faculty, and Students. Built to support the assessment workflow in one place.</p>
+              <div class="tag-list"><span>Python</span><span>Flask</span><span>MySQL</span></div>
+              <a class="project-button" href="https://github.com/sahilnagar82/AssessPro" target="_blank" rel="noopener noreferrer" aria-label="View AssessPro project on GitHub">View Project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal" aria-labelledby="library-title">
+            <div class="project-visual library-visual" aria-hidden="true">
+              <div class="book-stack"><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="visual-label">LIBRARY / CATALOGUE</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span>02</span><span>Management system</span></div>
+              <h3 id="library-title">Library Management System</h3>
+              <p>A system for managing book issues, returns and deposits, with fine management for overdue books.</p>
+              <div class="tag-list"><span>Book issue</span><span>Returns</span><span>Fines</span></div>
+              <span class="coming-soon" role="status">Repository Coming Soon</span>
+            </div>
+          </article>
+          <article class="project-card reveal" aria-labelledby="music-title">
+            <div class="project-visual music-visual" aria-hidden="true">
+              <div class="music-player"><span class="album-art">♫</span><div class="player-lines"><i></i><i></i></div><div class="player-progress"><i></i></div><span class="play-button">▶</span></div>
+              <span class="visual-label">MUSIC / NOW PLAYING</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span>03</span><span>Frontend · UI</span></div>
+              <h3 id="music-title">Music Clone</h3>
+              <p>A frontend music streaming interface exploring the visual language of digital music players.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <span class="coming-soon" role="status">Repository Coming Soon</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container education-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / Education</p>
+          <h2>Learning is<br><span class="gradient-text">the foundation.</span></h2>
+        </div>
+        <div class="education-content reveal">
+          <article class="education-card">
+            <span class="education-mark">B.Tech</span>
+            <div><p class="eyebrow">Currently pursuing · 7th semester</p><h3>Computer Science Engineering</h3><p>Anangpuria School of Management and Technology</p></div>
+            <span class="education-score">7.5 <small>CGPA</small></span>
+          </article>
+          <div class="school-scores">
+            <div><span>Class 12</span><strong>89<small>%</small></strong></div>
+            <div><span>Class 10</span><strong>93<small>%</small></strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section resume-section" id="resume">
+      <div class="container">
+        <div class="resume-card reveal">
+          <div>
+            <p class="eyebrow">05 / Resume</p>
+            <h2>My profile,<br><span class="gradient-text">in one document.</span></h2>
+          </div>
+          <div class="resume-actions" aria-label="Resume options">
+            <a class="resume-button resume-view" href="assets/Sahil_Nagar_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-disabled="true">
+              <span>View Resume</span>
+              <small>Resume Coming Soon</small>
+            </a>
+            <a class="resume-button resume-download" href="assets/Sahil_Nagar_Resume.pdf" download="Sahil_Nagar_Resume.pdf" aria-disabled="true">
+              <span>Download Resume</span>
+              <small>Resume Coming Soon</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-orb" aria-hidden="true"></div>
+          <p class="eyebrow">06 / Get in touch</p>
+          <h2>Have an idea?<br><span class="gradient-text">Let’s connect.</span></h2>
+          <p class="contact-copy">I’m always happy to connect, talk about web development, and hear about interesting ideas.</p>
+          <div class="contact-details" aria-label="Contact details">
+            <a href="mailto:sahilakhil440@gmail.com" aria-label="Email Sahil Nagar">
+              <span>Email</span>
+              <strong>sahilakhil440@gmail.com</strong>
+              <i aria-hidden="true">↗</i>
+            </a>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:sahilakhil440@gmail.com">Email Me <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="https://www.linkedin.com/in/sahil-nagar-505853377/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="https://github.com/sahilnagar82" target="_blank" rel="noopener noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home" aria-label="Back to top">SN<span>.</span></a>
+      <p>Designed & built by Sahil Nagar.</p>
+      <div class="footer-links">
+        <a href="https://github.com/sahilnagar82" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/sahil-nagar-505853377/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="copyright">© <span id="current-year"></span></span>
+    </div>
+  </footer>
+</body>
+</html>
