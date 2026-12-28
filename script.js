@@ -35,51 +35,18 @@ document.addEventListener("keydown", (event) => {
 const yearElement = document.querySelector("#current-year");
 yearElement.textContent = new Date().getFullYear();
 
-// Resume controls stay disabled until the PDF is actually present.
-const resumeViewButton = document.querySelector(".resume-view");
-const resumeDownloadButton = document.querySelector(".resume-download");
-const resumePath = resumeViewButton.getAttribute("href");
+const profileImage = document.querySelector(".profile-image");
+const profileFallback = document.querySelector(".profile-fallback");
 
-async function enableResumeLinks() {
-  try {
-    const response = await fetch(resumePath, { cache: "no-store" });
-    if (!response.ok) return;
-
-    [resumeViewButton, resumeDownloadButton].forEach((link) => {
-      link.setAttribute("aria-disabled", "false");
-      link.querySelector("small").textContent = "PDF resume";
-    });
-
-    resumeViewButton.addEventListener("click", (event) => {
-      event.preventDefault();
-      window.open(resumePath, "_blank", "noopener,noreferrer");
-    });
-
-    resumeDownloadButton.addEventListener("click", async (event) => {
-      event.preventDefault();
-      try {
-        const response = await fetch(resumePath, { cache: "no-store" });
-        if (!response.ok) return;
-
-        const resumeBlob = await response.blob();
-        const blobUrl = URL.createObjectURL(resumeBlob);
-        const downloadLink = document.createElement("a");
-        downloadLink.href = blobUrl;
-        downloadLink.download = "Sahil_Nagar_Resume.pdf";
-        document.body.appendChild(downloadLink);
-        downloadLink.click();
-        downloadLink.remove();
-        window.setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
-      } catch (error) {
-        // Leave the existing link available if the browser blocks the blob download.
-      }
-    });
-  } catch (error) {
-    // The PDF is absent or unavailable; the clearly marked placeholder remains disabled.
-  }
+function showProfileFallback() {
+  profileImage.hidden = true;
+  profileFallback.hidden = false;
 }
 
-enableResumeLinks();
+profileImage.addEventListener("error", showProfileFallback);
+if (profileImage.complete && profileImage.naturalWidth === 0) {
+  showProfileFallback();
+}
 
 const revealElements = document.querySelectorAll(".reveal");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
